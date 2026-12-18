@@ -79,7 +79,7 @@ if [[ $GIT_TAG_COMMIT != $GIT_MASTER_LOCAL_COMMIT ]] ; then
 fi
 
 TRUNK="$PLUGIN_UPDATE_LOCATION/trunk"
-DOTORG_PLUGIN_URL="http://plugins.svn.wordpress.org/page-optimize"
+DOTORG_PLUGIN_URL="https://plugins.svn.wordpress.org/page-optimize"
 
 echo -e "Checking out the .org plugin repo...\n"
 mkdir "$PLUGIN_UPDATE_LOCATION"
